@@ -11,7 +11,7 @@
 ```bash
 python -m venv .venv
 # Windows: .venv\Scripts\activate   /  macOS·Linux: source .venv/bin/activate
-pip install qiskit qiskit-aer numpy matplotlib
+pip install qiskit qiskit-aer qiskit-ibm-runtime numpy matplotlib
 ```
 
 ## 1주 차: 큐비트 하나
@@ -34,6 +34,7 @@ pip install qiskit qiskit-aer numpy matplotlib
 | Day 9 (11/24) | 2큐비트 게이트: CNOT, CZ, SWAP | [day09.py](week2/day09-two-qubit-gates/day09.py) | 제어가 1일 때만 타깃에 게이트. SWAP은 CNOT 세 개 |
 | Day 10 (11/25) | 곱 상태와 얽힘: 벨 상태 4개 | [day10.py](week2/day10-bell-states/day10.py) | H + CNOT이면 측정 결과가 00과 11로만 나온다 |
 | Day 11 (11/26) | 부분 측정과 GHZ 상태 | [day11.py](week2/day11-partial-measurement/day11.py) | 얽힌 큐비트 하나를 측정하면 나머지도 함께 정해진다 |
+| Day 12 (11/27) | 실제 양자컴퓨터: 트랜스파일, 샘플링, 노이즈 | [day12.py](week2/day12-real-hardware/day12.py) | 실제 장비에서는 벨 상태인데도 01, 10이 섞이고, 회로가 길수록 더 틀린다 |
 
 각 폴더의 `notes.md`에 개념 정리, 질문과 답, 실행 결과가 있습니다.
 
