@@ -36,6 +36,7 @@ pip install qiskit qiskit-aer qiskit-ibm-runtime numpy matplotlib
 | Day 11 (11/26) | 부분 측정과 GHZ 상태 | [day11.py](week2/day11-partial-measurement/day11.py) | 얽힌 큐비트 하나를 측정하면 나머지도 함께 정해진다 |
 | Day 12 (11/27) | 실제 양자컴퓨터: 트랜스파일, 샘플링, 노이즈 | [day12.py](week2/day12-real-hardware/day12.py) | 실제 장비에서는 벨 상태인데도 01, 10이 섞이고, 회로가 길수록 더 틀린다 |
 | Day 13 (11/28) | n큐비트 시뮬레이터 만들기 | [qsim_n.py](week2/day13-n-qubit-simulator/qsim_n.py) | 큐비트 하나마다 진폭이 2배라 30큐비트면 16 GB, 50큐비트면 16 PB |
+| Day 14 (11/29) | 2주 복습: 시뮬레이터 vs 장비 비교 | [compare_sim_vs_device.py](week2/day14-review/compare_sim_vs_device.py) | 같은 벨 상태도 장비와 큐비트에 따라 01+10이 0%, 2%, 19%로 달라진다 |
 
 각 폴더의 `notes.md`에 개념 정리, 질문과 답, 실행 결과가 있습니다.
 
